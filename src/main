@@ -1,0 +1,6 @@
+#!/bin/bash
+# Main entrypoint for the zero-copy-userspace-packet-filter application
+# This script would typically call the compiled binary or invoke the C functions directly
+
+# Example: ./src/packet_filter
+./src/packet_filter
